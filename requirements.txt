@@ -1,0 +1,12 @@
+streamlit
+google-generativeai
+sentence-transformers
+scikit-learn
+python-docx
+python-dotenv
+pandas
+plotly
+numpy
+torch
+transformers
+openpyxl
